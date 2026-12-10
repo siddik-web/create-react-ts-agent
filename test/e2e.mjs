@@ -14,6 +14,12 @@ const run = (cmd, args, cwd) => {
   const r = spawnSync(cmd, args, { cwd, stdio: "inherit" });
   if (r.status !== 0) {
     console.error(`FAILED: ${cmd} ${args.join(" ")}`);
+    // Surface npm's own debug log: CI output alone often hides the real cause.
+    const logDir = path.join(os.homedir(), ".npm", "_logs");
+    if (fs.existsSync(logDir)) {
+      const newest = fs.readdirSync(logDir).sort().pop();
+      if (newest) console.error(fs.readFileSync(path.join(logDir, newest), "utf8").split("\n").slice(-60).join("\n"));
+    }
     process.exit(r.status ?? 1);
   }
 };

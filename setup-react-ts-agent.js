@@ -18,7 +18,7 @@ const pkg = require("./package.json");
 
 const TEMPLATE_DIR = path.join(__dirname, "template");
 const DEFAULT_NAME = "react-ts-agent";
-const MIN_NODE = [20, 19];
+const MIN_NODE = [22, 12];
 
 // Files that npm would mangle or drop when published are stored under an alias.
 const RENAMES = { _gitignore: ".gitignore" };

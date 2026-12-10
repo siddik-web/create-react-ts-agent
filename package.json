@@ -31,7 +31,7 @@
     "template"
   ],
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=22.12.0"
   },
   "scripts": {
     "test": "node --test test/cli.test.js",

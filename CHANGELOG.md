@@ -21,4 +21,4 @@ Rewritten from a single-file script into a publishable CLI with a real `template
   package-name validation, Node version check, non-zero exit codes on failure.
 - Generated project: `.gitignore`, Prettier, EditorConfig, Vitest + Testing Library tests,
   jsx-a11y and react-hooks lint rules, project README, React 19 and Vite 7.
-- Repo: tests, GitHub Actions CI (Linux + Windows, Node 20/22/24, e2e), MIT license, contributing guide.
+- Repo: tests, GitHub Actions CI (Linux + Windows, Node 22/24, e2e), MIT license, contributing guide.

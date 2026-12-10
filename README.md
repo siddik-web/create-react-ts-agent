@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Requires Node.js 20.19 or newer. The tool has no runtime dependencies.
+The CLI needs Node.js 22.12+ (generated projects: 22.22.2+, 24.15+ or 26+). The tool has no runtime dependencies.
 
 ### Options
 
