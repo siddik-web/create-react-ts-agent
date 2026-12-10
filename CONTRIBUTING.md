@@ -5,7 +5,7 @@ Thanks for helping out! Issues and pull requests are welcome.
 ## Setup
 
 ```bash
-git clone <your fork>
+git clone https://github.com/<your-username>/create-react-ts-agent.git
 cd create-react-ts-agent
 npm test
 ```

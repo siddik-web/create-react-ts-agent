@@ -2,8 +2,26 @@
   "name": "create-react-ts-agent",
   "version": "1.0.0",
   "description": "Scaffold a React + TypeScript (Vite) project with an AI Senior Engineer agent config (soul.md, system.md, review/refactor prompts).",
-  "keywords": ["react", "typescript", "vite", "scaffold", "starter", "ai-agent", "claude", "prompt", "cli"],
+  "keywords": [
+    "react",
+    "typescript",
+    "vite",
+    "scaffold",
+    "starter",
+    "ai-agent",
+    "claude",
+    "prompt",
+    "cli"
+  ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/siddik-web/create-react-ts-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/siddik-web/create-react-ts-agent/issues"
+  },
+  "homepage": "https://github.com/siddik-web/create-react-ts-agent#readme",
   "bin": {
     "create-react-ts-agent": "setup-react-ts-agent.js"
   },
