@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  # Keeps the dependency pins in the generated project fresh.
+  - package-ecosystem: npm
+    directory: /template
+    schedule:
+      interval: weekly

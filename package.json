@@ -1,0 +1,22 @@
+{
+  "name": "create-react-ts-agent",
+  "version": "1.0.0",
+  "description": "Scaffold a React + TypeScript (Vite) project with an AI Senior Engineer agent config (soul.md, system.md, review/refactor prompts).",
+  "keywords": ["react", "typescript", "vite", "scaffold", "starter", "ai-agent", "claude", "prompt", "cli"],
+  "license": "MIT",
+  "bin": {
+    "create-react-ts-agent": "setup-react-ts-agent.js"
+  },
+  "main": "setup-react-ts-agent.js",
+  "files": [
+    "setup-react-ts-agent.js",
+    "template"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "test": "node --test test/cli.test.js",
+    "test:e2e": "node test/e2e.mjs"
+  }
+}

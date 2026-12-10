@@ -1,0 +1,6 @@
+node_modules
+.DS_Store
+.remember
+# output of running the CLI inside this repo
+/react-ts-agent
+*.tgz
